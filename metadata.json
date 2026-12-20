@@ -1,0 +1,6 @@
+{
+  "name": "Tulip Bouquet Studio",
+  "description": "An interactive botanical tulip bouquet painted on HTML5 Canvas with animated blooming, petal physics, realistic butterflies, live customization, and a VS Code-style code panel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
